@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+
+# Model weights
+*.pth
+
+# OS files
+.DS_Store
+
+# Project specific
+.clip_cache/
+evaluation_results/evaluation_data.json
